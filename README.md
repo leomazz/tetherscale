@@ -1,5 +1,7 @@
 # tetherscale
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24945940.svg)](https://doi.org/10.5281/zenodo.24945940)
+
 Lumped-mass simulator and similarity tools for space tethers, in Python (NumPy and SciPy).
 It solves the planar dynamics of a tether with two end bodies in two environments that share
 the same internal-force model:
@@ -99,10 +101,12 @@ compared with the orbital radius), point-mass end bodies without attitude, and n
 aerodynamic drag on the floating bodies. Slack and snap responses are not converged with
 respect to the number of segments (Supplementary Material, Section S1).
 
-## Paper
+## Paper and citation
 
 L. M. Mazzariol, A. Fenili, *Distorted similarity of space tethers and a rotating saddle that
 reproduces the gravity-gradient field on the ground*, submitted to Acta Astronautica.
+
+Code: L. M. Mazzariol, *tetherscale* v0.2.0, Zenodo, https://doi.org/10.5281/zenodo.24945940.
 
 ## Authors and development
 

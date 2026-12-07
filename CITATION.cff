@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 title: "tetherscale: lumped-mass simulator and similarity tools for space tethers and rotating saddle testbeds"
 version: 0.2.0
+doi: 10.5281/zenodo.24945940
 license: MIT
 repository-code: "https://github.com/leomazz/tetherscale"
 authors:
