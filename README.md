@@ -106,15 +106,16 @@ reproduces the gravity-gradient field on the ground*, submitted to Acta Astronau
 
 ## Authors and development
 
-The model and the code are by Leonardo M. Mazzariol. The lumped-mass formulation comes from
-the author's MATLAB models of planar tethers (2019–2020). For this work it was rewritten in
-Python and extended to the rotating saddle, to variable length, and to capture and release.
-The Python code, including these extensions, was written with the assistance of Claude Code
-(Anthropic), an AI coding tool, which was also used for debugging. The model equations, the
-choice of the cases and the verification of the results are the author's: the code was
-checked against the Jacobi integral, the libration frequency of the rigid dumbbell, the
-closed-form free flight in the Hill frame and the complete-similarity cases of the paper.
-The author is responsible for the code; the AI tool is not an author.
+The model is by André Fenili and Leonardo M. Mazzariol, and the code is by Leonardo M.
+Mazzariol. The lumped-mass formulation comes from earlier MATLAB models of planar tethers
+(2019–2020). For this work it was rewritten in Python and extended to the rotating saddle, to
+variable length, and to capture and release. The Python code, including these extensions, was
+written with the assistance of Claude Code (Anthropic), an AI coding tool, which was also used
+for debugging. The model equations, the choice of the cases and the verification of the
+results are the authors': the code was checked against the Jacobi integral, the libration
+frequency of the rigid dumbbell, the closed-form free flight in the Hill frame and the
+complete-similarity cases of the paper. L. M. Mazzariol is responsible for the code; the AI
+tool is not an author.
 
 ## License
 
