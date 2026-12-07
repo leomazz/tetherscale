@@ -17,5 +17,13 @@
     "gravity gradient",
     "ground testbed",
     "lumped-mass model"
+  ],
+  "contributors": [
+    {
+      "name": "Fenili, André",
+      "affiliation": "Federal University of ABC (UFABC)",
+      "orcid": "0000-0002-2631-7896",
+      "type": "Researcher"
+    }
   ]
 }
