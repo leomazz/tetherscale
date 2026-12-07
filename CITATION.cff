@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "tetherscale: lumped-mass simulator and similarity tools for space tethers and rotating saddle testbeds"
+version: 0.2.0
+license: MIT
+repository-code: "https://github.com/leomazz/tetherscale"
+authors:
+  - family-names: Mazzariol
+    given-names: Leonardo M.
+    affiliation: "University of São Paulo (USP)"
+    orcid: "https://orcid.org/0000-0003-0621-0407"
+keywords:
+  - space tether
+  - similarity laws
+  - scaled models
+  - gravity gradient
+  - ground testbed

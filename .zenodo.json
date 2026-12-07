@@ -1,0 +1,14 @@
+{
+  "title": "tetherscale: lumped-mass simulator and similarity tools for space tethers and rotating saddle testbeds",
+  "upload_type": "software",
+  "description": "Python package, tests and scripts that reproduce every result and figure of the paper 'Distorted similarity of space tethers and a rotating saddle that reproduces the gravity-gradient field on the ground' (L. M. Mazzariol, A. Fenili; submitted to Acta Astronautica). The code solves the planar lumped-mass dynamics of a tether with two end bodies in the Hill frame of a circular orbit and on a rotating table with a saddle-shaped surface, and evaluates the dimensionless numbers that govern scaled models. The Python code was ported from the author's earlier MATLAB models with the assistance of an AI coding tool (Claude Code, Anthropic), also used for debugging; the AI tool is not an author.",
+  "creators": [
+    {
+      "name": "Mazzariol, Leonardo M.",
+      "affiliation": "University of São Paulo (USP)",
+      "orcid": "0000-0003-0621-0407"
+    }
+  ],
+  "license": "MIT",
+  "keywords": ["space tether", "similarity laws", "scaled models", "gravity gradient", "ground testbed", "lumped-mass model"]
+}
