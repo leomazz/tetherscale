@@ -1,3 +1,5 @@
+# Minimum versions. The results of the paper were obtained with
+# Python 3.13, numpy 2.5.3, scipy 1.18.1 and matplotlib 3.11.2.
 numpy>=1.22
 scipy>=1.9
 matplotlib>=3.5
