@@ -20,7 +20,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "src"))
 from tetherscale import Table  # noqa: E402
 
-FIG = os.path.join(ROOT, "figures")
+FIG = os.path.join(ROOT, "paper", "figures")
 os.makedirs(FIG, exist_ok=True)
 
 # validated categorical order (blue, orange, aqua, violet) + ink colours
@@ -454,11 +454,11 @@ def fig_release():
     if not os.path.exists(f):
         return
     H = pickle.load(open(f, "rb"))
-    envs = [("proto", "20 km prototype (orbit)", C1, "-", 1.5),
-            ("saddle0.153", r"saddle, $\Pi_s=0.15$", C2, (0, (4, 2)), 1.1),
-            ("saddle0.038", r"saddle, $\Pi_s=0.038$", C3, (0, (1, 1.3)), 1.4),
-            ("flat", "flat table", C4, "-.", 1.0)]
-    fig, axs = plt.subplots(1, 3, figsize=(W2, 2.45))
+    envs = [("proto", "20 km prototype in orbit", "#222222", "-", 0.9),
+            ("saddle0.153", r"saddle, $\Pi_s=0.15$", "#a11d1d", (0, (4, 2)), 1.1),
+            ("saddle0.038", r"saddle, $\Pi_s=0.038$", "#1f5fbf", "-", 1.1),
+            ("flat", "flat table", "#1b6e2f", "-.", 1.0)]
+    fig, axs = plt.subplots(1, 3, figsize=(W2, 3.0))
     # (a) pendular hook before and after release
     ax = axs[0]
     for tag, lab, c, ls, lw in envs:
@@ -477,11 +477,11 @@ def fig_release():
             k = r["tau"] <= r["tau_r"]
             rate = np.gradient(r["theta_norelease"], r["tau"])
             ax.plot(r["tau"][k] / (2 * np.pi), rate[k] / (sig - 1), color=c, ls=ls, lw=lw)
-        ax.text(r["tau_r"] / (2 * np.pi), 1.0, rf"  $\sigma={sig}$", fontsize=7, color=INK2,
+        ax.text(r["tau_r"] / (2 * np.pi), 1.0, rf"  $\sigma={sig}$", fontsize=8, color=INK2,
                 va="bottom")
     ax.set_xlabel(r"$\tau/2\pi$ (orbits)")
     ax.set_ylabel(r"$\dot\theta/[(\sigma-1)W]$")
-    ax.set_title("rotovator, first revolution")
+    ax.set_title("rotovator, until release")
     # (c) payload free flight after release
     ax = axs[2]
     for mode in ("pend", "rot3", "rot8"):
@@ -498,17 +498,21 @@ def fig_release():
         ax.plot(p0[1], p0[0], "o", color=INK, ms=2.5)
         lab = "pendular" if mode == "pend" else rf"$\sigma={mode[3:]}$"
         pe = H[f"{mode}_proto"]["pay_r"][min(n, len(ref["pay_r"])) - 1]
-        ax.annotate(lab, (pe[1], pe[0]), fontsize=7, color=INK2, xytext=(2, 2),
+        ax.annotate(lab, (pe[1], pe[0]), fontsize=8, color=INK2,
+                    xytext=(-4, 2) if mode == "pend" else (3, 0), ha="right" if mode == "pend" else "left",
                     textcoords="offset points")
     ax.set_xlabel(r"$y/L$ (along-track)")
     ax.set_ylabel(r"$x/L$ (radial)")
     ax.set_aspect("equal", adjustable="datalim")
     ax.set_title("payload after release")
     for k, ax in enumerate(axs):
+        t = ax.get_title()
+        ax.set_title("")
+        ax.set_title(t, loc="right")
         panel(ax, "(" + "abc"[k] + ")")
     h, l = axs[0].get_legend_handles_labels()
-    fig.legend(h, l, loc="lower center", ncol=4, bbox_to_anchor=(0.5, -0.01))
-    fig.tight_layout(rect=(0, 0.08, 1, 1))
+    fig.legend(h, l, loc="lower center", ncol=4, bbox_to_anchor=(0.5, -0.01), fontsize=8.5)
+    fig.tight_layout(rect=(0, 0.1, 1, 1))
     save(fig, "figS1_release")
 
 

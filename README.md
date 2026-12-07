@@ -41,6 +41,7 @@ Matplotlib 3.11.
 | `scripts/run_bench_length.py` | `results/summary_bench_length.json` | Section 5.6; Table 3 |
 | `scripts/run_convergence.py` | `results/summary_convergence.json` | Supplementary S1 |
 | `scripts/fig1_nodes.py` | `results/fig1_nodes.pkl` | Fig. 1b |
+| `scripts/run_hook_fig.py` | `results/hook.pkl` | Fig. S1 (short runs, up to the release) |
 | `scripts/make_figures.py` | `figures/` | Figs. 1–6 and S1 |
 
 The scripts run the cases in parallel (`--procs N` sets the number of processes). Most cases
